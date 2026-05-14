@@ -1,5 +1,11 @@
 **Work in Progress! You may find incomplete or inconsistent documentation. I'm working on it.**
 
+## Quick Start
+
+* **[[Creating a Simple Add‐in]]**
+
+## Key Articles
+
 **[[Architecture Overview]]**  
 An overview of the Mono.Addins architecture.
 
