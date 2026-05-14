@@ -52,6 +52,18 @@ public interface ICommand
 
 The **[TypeExtensionPoint]** attribute when applied to a class or interface declares an extension point which accepts objects of that type. In this example, we are creating an extension point for objects implementing the type ICommand.
 
+
+### Alternate Declaring Extension Point via XML
+
+The following sample uses a "`YourApp.addin.xml`" file:
+
+```xml
+  <!-- Define Extension Points -->
+  <ExtensionPoint path="/ToolsHub/OnStartup">
+    <ExtensionNode name="OnStartupAddin" objectType="Xeno.ToolsHub.ExtensionModel.IOnStartupExtension" />
+  </ExtensionPoint>
+```
+
 ## Implementing the add-in
 
 An add-in extending the above extension point would look like this:
