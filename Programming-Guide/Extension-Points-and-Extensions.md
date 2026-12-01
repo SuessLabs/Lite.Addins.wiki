@@ -1,7 +1,7 @@
 |[[Home]] > [[Programming Guide]] > Extension Points and Extensions|
 |:---|
 
-A typical Mono.Addins based application is composed of:
+A typical Lite.Addins based application is composed of:
 * A **host application** (or **add-in host**), which defines several **extension points**.
 * Several **add-ins**, which extend extension points defined by a host.
 
@@ -11,20 +11,20 @@ The following code is a basic example of an add-in host application. This applic
 
 ```c#
 using System;
-using Mono.Addins;
+using Lite.Addins;
 
 [assembly:AddinRoot ("HelloWorld", "1.0")]
 
 class MainClass
 {
-	public static void Main ()
-	{
-		AddinManager.Initialize ();
-		AddinManager.Registry.Update ();
+  public static void Main ()
+  {
+    AddinManager.Initialize ();
+    AddinManager.Registry.Update ();
 		
-		foreach (ICommand cmd in AddinManager.GetExtensionObjects<ICommand> ())
-			cmd.Run ();
-	}
+    foreach (ICommand cmd in AddinManager.GetExtensionObjects<ICommand> ())
+      cmd.Run ();
+  }
 }
 ```
 
@@ -41,12 +41,12 @@ However, for this example to be complete, the extension point must be declared.
 The extension point for the above example can be declared like this:
 
 ```c#
-using Mono.Addins;
+using Lite.Addins;
 
 [TypeExtensionPoint]
 public interface ICommand
 {
-	void Run ();
+  void Run ();
 }
 ```
 
@@ -70,7 +70,7 @@ An add-in extending the above extension point would look like this:
 
 ```c#
 using System;
-using Mono.Addins;
+using Lite.Addins;
 
 [assembly:Addin]
 [assembly:AddinDependency ("HelloWorld", "1.0")]
@@ -78,10 +78,10 @@ using Mono.Addins;
 [Extension]
 public class HelloCommand: ICommand
 {
-	public void Run ()
-	{
-		Console.WriteLine ("Hello World!");
-	}
+  public void Run ()
+  {
+    Console.WriteLine ("Hello World!");
+  }
 }
 ```
 
