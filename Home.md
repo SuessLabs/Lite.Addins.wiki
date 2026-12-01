@@ -23,5 +23,5 @@ Complete documentation of the Lite.Addins API.
 **[[FAQ]]**  
 Frequently Asked Questions
 
-**[[Projects using Lite.Addins]]**  
+**[[Projects using Mono.Addins]]**  
 A list of projects and applications that are using Lite.Addins. Add yours!
