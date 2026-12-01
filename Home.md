@@ -1,4 +1,6 @@
-**Work in Progress! You may find incomplete or inconsistent documentation. I'm working on it.**
+> _**Work in Progress! You may find incomplete or inconsistent documentation.**_
+
+Lite.Addins, the next evolution of Mono.Addins.
 
 ## Quick Start
 
