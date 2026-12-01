@@ -1,6 +1,6 @@
 > _**Work in Progress! You may find incomplete or inconsistent documentation.**_
 
-Lite.Addins, the next evolution of Mono.Addins.
+[Lite.Addins](https://github.com/SuessLabs/Lite.Addins/wiki), the next evolution of Mono.Addins.
 
 ## Quick Start
 
